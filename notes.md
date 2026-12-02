@@ -1,4 +1,4 @@
-🟢After 31-Oct - Changes
+🟢UnionBank
 https://www.youtube.com/watch?v=y6Y-VFyUwqM
 🚩Country Power shuffling > Bank rule Changes > Gold ⬆️ > Bank ⬆️Interest Rate > Nifty may 25% bullish > Bank, Metal, real estate, defence, metal(copper), PSU> S&P 15% ⬆️ > 
 🚩Mar 27 - Gold ⬆️ 2L
