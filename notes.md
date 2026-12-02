@@ -1,4 +1,4 @@
-🟢UnionBank
+🟢UnionBank - 5Paisa
 🚩Entry 211
 🚩Exit : 199 (2 × daily ATR below entry) 
 🚩if goes up, SL : Chandelier: 22-day high − 3 × ATR
