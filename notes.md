@@ -2,7 +2,7 @@
 🚩Entry 211
  🚩Exit : 199 (2 × daily ATR below entry) 
 🚩if goes up, SL : Chandelier: 22-day high − 3 × ATR
-🚩31-Oct-26 to 25-Jan-27 Stock bearish Nov - first 2 weeks
+
 
 ===============
 🟢After 31-Oct - Changes
