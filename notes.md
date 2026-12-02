@@ -1,5 +1,5 @@
 🟢UnionBank
-🚩 
+🚩Entry 211 
 🚩Mar 27 - Gold ⬆️ 2L
 🚩31-Oct-26 to 25-Jan-27 Stock bearish Nov - first 2 weeks
 
