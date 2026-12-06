@@ -7,7 +7,7 @@ Study
 🚩Sell PUT option   Rs. 200 - 400 ( if closure above the line) ➡️ Buy 2% distance Lower Strike ( if sold 20000 PE then Buy 19600 PE )
 🚩Hedging : Buy Monthly option 2% distance away from selling strike + roll over on every 18th of every month
 🟢Case : SELL Nifty 30 Mar 27000 @ 400 + BUY Dec 27500 
-
+👉 Wait for 
 
 
 
