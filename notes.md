@@ -1,4 +1,4 @@
-Study 
+Study (https://www.youtube.com/watch?v=sr0OuxU54qI&t=1036s)
 🚩Bollinger Band - only middle one - value 21
 🚩Nifty - 1D
 🚩Time : 3:15 PM
