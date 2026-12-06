@@ -3,7 +3,7 @@ Study
 🚩Nifty - 1D
 🚩Time : 3:15 PM
 🚩Multiples of 500
-🚩Sell 
+🚩Sell Call option 
 
 
 
