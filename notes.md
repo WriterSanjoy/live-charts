@@ -9,6 +9,7 @@ Study
 🟢Case : SELL Nifty 30 Mar 27000 @ 400
 
 
+
 🟢UnionBank - 5Paisa
 🚩Entry 211
 🚩Exit : 199 (2 × daily ATR below entry) 
