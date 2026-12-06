@@ -4,7 +4,8 @@ Study
 🚩Time : 3:15 PM
 🚩Multiples of 500
 🚩Sell CALL option Rs. 200 - 400 ( if closure below the line)
-🚩Sell PUT option Rs. 200 - 400 ( if closure below the line)
+🚩Sell PUT option Rs. 200 - 400 ( if closure above the line)
+
 
 
 🟢UnionBank - 5Paisa
