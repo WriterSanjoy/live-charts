@@ -9,7 +9,7 @@ Study (https://www.youtube.com/watch?v=sr0OuxU54qI&t=1036s)
 🟢Case : SELL Nifty 30 Mar 27000 @ 400 + BUY Dec 27500 
 👉 Wait for Sell ce to ~400 and check the date. if before 18th of dec, then buy Dec'26 CE. On 18th rollover to Jan'27 CE
 
-
+=========================================================================================================
 
 🟢UnionBank - 5Paisa
 🚩Entry 211
