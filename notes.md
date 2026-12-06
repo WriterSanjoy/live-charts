@@ -4,7 +4,7 @@ Study
 🚩Time : 3:15 PM
 🚩Multiples of 500
 🚩Sell Call option Rs. 200 - 400 ( if closure below the line)
-
+🚩Sell Call option Rs. 200 - 400 ( if closure below the line)
 
 
 🟢UnionBank - 5Paisa
