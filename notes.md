@@ -6,7 +6,7 @@ Study
 🚩Sell CALL option Rs. 200 - 400 ( if closure below the line)
 🚩Sell PUT option Rs. 200 - 400 ( if closure above the line)
 🚩Hedging : Buy Monthly option 2% distance away from selling strike + roll over at every 18th of every month
-🟢Case : 
+🟢Case : SELL Nif
 
 
 🟢UnionBank - 5Paisa
