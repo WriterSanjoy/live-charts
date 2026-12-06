@@ -1,5 +1,6 @@
 Study
-🚩Bollingar Band
+🚩Bollingar Band - only middle one
+🚩
 
 
 
