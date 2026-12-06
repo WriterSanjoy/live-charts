@@ -1,5 +1,5 @@
 Study
-🚩Bollingar Band - only middle one
+🚩Bollingar Band - only middle one - value 21
 🚩
 
 
