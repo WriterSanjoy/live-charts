@@ -3,7 +3,7 @@ Study
 🚩Nifty - 1D
 🚩Time : 3:15 PM
 🚩Multiples of 500
-🚩Sell Call option Rs. 200 - 400 ( if closure below the line)
+🚩Sell CALL option Rs. 200 - 400 ( if closure below the line)
 🚩Sell PUT option Rs. 200 - 400 ( if closure below the line)
 
 
