@@ -8,6 +8,7 @@ Study
 🚩Hedging : Buy Monthly option 2% distance away from selling strike + roll over at every 18th of every month
 
 
+
 🟢UnionBank - 5Paisa
 🚩Entry 211
 🚩Exit : 199 (2 × daily ATR below entry) 
