@@ -5,7 +5,7 @@ Study
 🚩Multiples of 500
 🚩Sell CALL option Rs. 200 - 400 ( if closure below the line)
 🚩Sell PUT option Rs. 200 - 400 ( if closure above the line)
-
+🚩Hedging : Buy Monthly option 
 
 
 🟢UnionBank - 5Paisa
