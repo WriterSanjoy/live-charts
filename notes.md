@@ -3,7 +3,7 @@ Study
 🚩Nifty - 1D
 🚩Time : 3:15 PM
 🚩Multiples of 500
-🚩Sell CALL option Rs. 200 - 400 ( if closure below the line) 
+🚩Sell CALL option Rs. 200 - 400 ( if closure below the line)  ➡️ 
 🚩Sell PUT option Rs. 200 - 400 ( if closure above the line)
 🚩Hedging : Buy Monthly option 2% distance away from selling strike + roll over at every 18th of every month
 🟢Case : SELL Nifty 30 Mar 27000 @ 400
