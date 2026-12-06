@@ -1,6 +1,6 @@
 Study
 🚩Bollingar Band - only middle one - value 21
-🚩
+🚩Nifty - 1D
 
 
 
