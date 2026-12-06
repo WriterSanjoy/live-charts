@@ -1,4 +1,4 @@
-Study
+Study 
 🚩Bollinger Band - only middle one - value 21
 🚩Nifty - 1D
 🚩Time : 3:15 PM
