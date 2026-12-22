@@ -11,6 +11,9 @@ Study (https://www.youtube.com/watch?v=sr0OuxU54qI&t=1036s)
 
 =========================================================================================================
 
+
+
+
 🟢UnionBank - 5Paisa
 🚩Entry 211
 🚩Exit : 199 (2 × daily ATR below entry) 
