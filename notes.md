@@ -10,7 +10,7 @@ Study (https://www.youtube.com/watch?v=sr0OuxU54qI&t=1036s)
 👉 Wait for Sell ce to ~400 and check the date. if before 18th of dec, then buy Dec'26 CE. On 18th rollover to Jan'27 CE
 
 =========================================================================================================
-NIFTY at 25,465.20
+NIFTY at 25,465.20 22/12
 Leg	Action	Suggested NIFTY Strike (Jan 2027 Expiry)	Chart Rationale
 Upside Protection	Buy 1 Lot Call	26,500 CE (300 pts above short call)	Hard caps upside loss above the 26,373 swing high.
 Upside Income	        Sell 1 Lot Call	26,200 CE (~0.18–0.22 Delta)	        Sits safely just beneath the recent peak resistance.
