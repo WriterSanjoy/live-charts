@@ -19,7 +19,7 @@ Downside Protection	Buy 1 Lot Put	24,500 PE (300 pts below short put)	Hard caps 
 
 1. shift the 4 strikes symmetrically so your short Call and short Put sit roughly 700–800 points away from wherever NIFTY is trading at 3:15 PM (keeping the 300-point protective wings).
 
-
+=========================================================================================================
 
 
 🟢UnionBank - 5Paisa
