@@ -13,7 +13,7 @@ Study (https://www.youtube.com/watch?v=sr0OuxU54qI&t=1036s)
 
 Leg	Action	Suggested NIFTY Strike (Jan 2027 Expiry)	Chart Rationale
 Upside Protection	Buy 1 Lot Call	26,500 CE (300 pts above short call)	Hard caps upside loss above the 26,373 swing high.
-Upside Income	Sell 1 Lot Call	26,200 CE (~0.18–0.22 Delta)	Sits safely just beneath the recent peak resistance.
+Upside Income	        Sell 1 Lot Call	26,200 CE (~0.18–0.22 Delta)	Sits safely just beneath the recent peak resistance.
 Downside Income	Sell 1 Lot Put	24,800 PE (~0.18–0.22 Delta)	Sits just above the 50-day SMA support (24,677).
 Downside Protection	Buy 1 Lot Put	24,500 PE (300 pts below short put)	Hard caps downside loss below the 50-day SMA.
 
