@@ -20,6 +20,8 @@ Downside Protection	Buy 1 Lot Put	24,500 PE (300 pts below short put)	Hard caps 
 
 
 
+
+
 🟢UnionBank - 5Paisa
 🚩Entry 211
 🚩Exit : 199 (2 × daily ATR below entry) 
