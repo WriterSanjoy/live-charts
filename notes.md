@@ -31,7 +31,8 @@ Rule 2	Trend Reversal Trigger	Nifty's price at 3:15 PM must be strictly above th
 🚨Ensures you never sell Put spreads into a falling knife—you only enter once buyers reclaim control.
 Rule 3	Short Strike Selection	Sell 2 lots (130 qty) of Monthly OTM Call & Put closest to ~0.16 – 0.18 Delta (verify Call strike clears major daily swing resistance like 26,373).	
 🚨Gives an ~82%–84% statistical probability of profit per side and adapts automatically to current IV rather than rigid point distances.
-Rule 4	Protective Wing Width	Buy 2 lots (130 qty) of Monthly Call & Put exactly 300 points further OTM (put BUY legs first in Dhan basket).	Caps maximum gross risk at 300 × 130 = ₹39,000 (minus net credit collected) and blocks only ~₹85k–₹95k of your ₹3.29L pledged LIQUIDCASE.
+Rule 4	Protective Wing Width	Buy 2 lots (130 qty) of Monthly Call & Put exactly 300 points further OTM (put BUY legs first in Dhan basket).	
+🚨Caps maximum gross risk at 300 × 130 = ₹39,000 (minus net credit collected) and blocks only ~₹85k–₹95k of your ₹3.29L pledged LIQUIDCASE.
 
 
 
