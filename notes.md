@@ -17,7 +17,8 @@ Upside Income	        Sell 1 Lot Call	26,200 CE (~0.18–0.22 Delta)	        Sit
 Downside Income	Sell 1 Lot Put	24,800 PE (~0.18–0.22 Delta)	        Sits just above the 50-day SMA support (24,677).
 Downside Protection	Buy 1 Lot Put	24,500 PE (300 pts below short put)	Hard caps downside loss below the 50-day SMA.
 
-1. shift the 4 strikes symmetrically so your short Call and short Put sit roughly 700–800 points away from wherever NIFTY is trading at 3:15 PM (keeping the 300-point protective wings).
+1. shift the 4 strikes symmetrically 
+so your short Call and short Put sit roughly 700–800 points away from wherever NIFTY is trading at 3:15 PM (keeping the 300-point protective wings).
 
 =========================================================================================================
 
